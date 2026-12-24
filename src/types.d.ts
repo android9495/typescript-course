@@ -1,0 +1,1 @@
+type Accesses = "read" | "write" | "edit" | "delete" | "create" ;
